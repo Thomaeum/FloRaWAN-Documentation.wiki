@@ -4,7 +4,7 @@ Here, you will find all information on the FloRaWAN project.
 
 ToDo: General introduction to the project.
 
-# structure
+# documentation structure
 
 This documentation consists of the following sections.
 
@@ -15,7 +15,11 @@ If you are just getting started, this is the place to start reading.
 
 ## [LoRaWAN infrastructure](https://github.com/Thomaeum/FloRaWAN-Documentation/wiki/LoRaWAN-infrastructure)
 
+This part deals with the LoRaWAN infrastructure required for this project to work. Additionally, details on our LoRaWAN setup are provided.
+
 ## [the Things Network configuration](https://github.com/Thomaeum/FloRaWAN-Documentation/wiki/the-Things-Network-configuration)
+
+Thsi part shows how we configure the Things Network to work according to our needs. As The Things Network is the step between data collection and data storage, the configuration must be adapted to other project needs.
 
 ## [FloRaWAN Node](https://github.com/Thomaeum/FloRaWAN-Documentation/wiki/FloRaWAN-Node)
 
