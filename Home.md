@@ -25,7 +25,7 @@ Thsi part shows how we configure the Things Network to work according to our nee
 
 ### [FloRaWAN Node](https://github.com/Thomaeum/FloRaWAN-Documentation/wiki/FloRaWAN-Node)
 
-This part includes technical details on the FloRaWAN Node software, which runs on our custom sensor nodes for data collection.
+This part includes technical details on our FloRaWAN Nodes (sensor units), its hardware, and its software. This part of the project is responsible for collecting data.
 
 ### [data pipeline and storage](https://github.com/Thomaeum/FloRaWAN-Documentation/wiki/data-pipeline-and-storage)
 
