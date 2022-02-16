@@ -13,6 +13,7 @@ According to the project architecture, we currently intend to measure the follow
 - [temperature](https://github.com/Thomaeum/FloRaWAN-Documentation/wiki/sensor:-temperature)
 
 Please refer to the individual pages for more details on the chosen sensor, its characteristics, and its use.
+Schematics can be found [here](https://github.com/Thomaeum/FloRaWAN-Documentation/wiki/Schematics---Pin-Mapping)
 
 ## MCU and software
 
