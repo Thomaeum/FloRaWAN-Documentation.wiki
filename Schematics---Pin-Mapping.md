@@ -1,5 +1,7 @@
 # ESP 32 (Dev-Kit-V2)
 
+This is the Pin Mapping we use for our ESP32 based Node
+
 ## Capacitive Soil Moisture Sensor v1.2
 | **Sensor** | **MCU** |
 | - | - |
@@ -37,6 +39,7 @@
 | DI05 | Not connected |
 | DI02 | D2 |
 | DI01 | D4 |
+| DI00 | D26 |
 | 3.3V | 3.3V |
 | DI04 | Not connected |
 | DI03 | Not connected |
