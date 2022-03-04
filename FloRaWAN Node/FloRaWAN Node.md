@@ -9,7 +9,7 @@ Generally, there are several aspects concerning the FloRaWAN Nodes.
 ## sensors
 
 According to the project architecture, we currently intend to measure the following properties:
-- [capacative soil moisture](https://github.com/Thomaeum/FloRaWAN-Documentation/wiki/sensor:-capacative-soil-moisture)
+- [capacative soil moisture](https://github.com/Thomaeum/FloRaWAN-Documentation/wiki/sensor:-capacative-soil-moisutre)
 - [photo resistor ](https://github.com/Thomaeum/FloRaWAN-Documentation/wiki/sensor:-photo-resistor)
 - [dht22: temperature and humidity](https://github.com/Thomaeum/FloRaWAN-Documentation/wiki/sensor:-dht22)
 - [bmp280](https://github.com/Thomaeum/FloRaWAN-Documentation/wiki/sensor:-bmp280)
