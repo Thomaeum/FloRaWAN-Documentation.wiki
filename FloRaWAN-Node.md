@@ -15,6 +15,7 @@ According to the project architecture, we currently intend to measure the follow
 - [bmp280](https://github.com/Thomaeum/FloRaWAN-Documentation/wiki/sensor:-bmp280)
 
 Please refer to the individual pages for more details on the chosen sensor, its characteristics, and its use.
+Schematics can be found [here](https://github.com/Thomaeum/FloRaWAN-Documentation/wiki/Schematics---Pin-Mapping)
 
 ## MCU and software
 
